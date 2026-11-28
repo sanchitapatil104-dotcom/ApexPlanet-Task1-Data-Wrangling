@@ -1,0 +1,16 @@
+# Data Dictionary - ApexPlanet Sales Dataset
+
+| Column        | Data_Type   |   Unique_Values |   Missing_Values | Example      | Meaning                                                             | Business_Relevance                                                     |
+|:--------------|:------------|----------------:|-----------------:|:-------------|:--------------------------------------------------------------------|:-----------------------------------------------------------------------|
+| Order_ID      | object      |             992 |                0 | ORD100002    | Unique identifier of each order                                     | Primary key; used to count orders                                      |
+| Order_Date    | object      |             342 |                0 | 2025-02-25   | Date the order was placed                                           | Trend, seasonality and monthly/quarterly reporting                     |
+| Customer_ID   | object      |             947 |                0 | CUST5529     | Identifier of the customer                                          | Intended for customer analysis, but not unique per person in this data |
+| Customer_Name | object      |             425 |                0 | Customer_227 | Name label of the customer                                          | Display only                                                           |
+| Age           | float64     |              48 |               20 | 30.0         | Customer age in years                                               | Age-based customer segmentation                                        |
+| Gender        | object      |               2 |                0 | Female       | Customer gender (Male/Female)                                       | Demographic segmentation                                               |
+| City          | object      |               8 |               13 | Bengaluru    | City where the order was placed                                     | Regional performance and logistics planning                            |
+| Product       | object      |               6 |                0 | Rice         | Item sold (Mobile, Laptop, Book, Chair, Shoes, Rice)                | Product performance and top sellers                                    |
+| Category      | object      |               5 |                0 | Grocery      | Product group (Electronics, Education, Furniture, Fashion, Grocery) | Category-level revenue and sales mix                                   |
+| Quantity      | int64       |              10 |                0 | 7            | Number of units in the order                                        | Basket size and demand volume                                          |
+| Unit_Price    | float64     |            1000 |                0 | 2829.77      | Price per unit (INR)                                                | Pricing analysis                                                       |
+| Total_Sales   | float64     |            1000 |                0 | 19808.39     | Order revenue = Quantity x Unit_Price (INR)                         | Main revenue measure and base for KPIs                                 |
